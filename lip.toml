@@ -5,7 +5,7 @@ version = "1.1.0-mc26.60"
 [info]
 name = "Animated Mojang"
 description = "Animated Minecraft title, 3D cave background and menu camera transitions for Bedrock 1.26.60.05 / LeviLamina 26.60 client (26.60.8 or later)."
-tags = ["platform:levilamina", "type:mod", "platform:client"]
+tags = ["platform:levilamina", "type:mod", "platform:client", "utility"]
 logo = "https://raw.githubusercontent.com/MRUIAW/Animated-Mojang/refs/heads/main/resources/pack_icon.png"
 
 [[variants.""]]
